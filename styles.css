@@ -5,7 +5,7 @@
 body {
   font-family: "Courier New", Courier, monospace;
   display: flex;
-  background-color: rgba(0, 251, 255, 0.353);
+  background-color: black;
 }
 .header__title {
   position: fixed;
@@ -27,7 +27,7 @@ body {
 .button {
   align-items: space-around;
   width: 20%;
-  background-color: aquamarine;
+  background-color: azure;
 }
 .card {
   padding: 100px;
