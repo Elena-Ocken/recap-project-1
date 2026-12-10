@@ -34,12 +34,13 @@ body {
   justify-content: space-around;
 }
 .card__1 {
-  background-color: beige;
+  background-color: lavender;
 }
 
-.card__1--answere {
-  display: block;
-}
 .card__2 {
-  background-color: antiquewhite;
+  background-color: lavender;
+}
+
+.card__3 {
+  background-color: lavender;
 }
