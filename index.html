@@ -12,43 +12,70 @@
       <h1 class="header__title">Cat Quiz</h1>
     </header>
     <nav class="navbar" aria-label="Homenavigation">
-      <button class="button">
-        <a href="index.html" aria-current="page">
+      <button class="button button__active">
+        <a
+          href="index.html"
+          aria-current="page"
+          class="navbar__link navbar__link--active"
+        >
           <img src="./assets/house.svg" alt="Home" width="24" height="24" />
         </a>
       </button>
       <button class="button">
-        <a href="index.html" aria-current="page">
-          <img src="./assets/bookmark.svg" alt="Home" width="24" height="24" />
+        <a href="index.html" aria-current="page" class="navbar__link">
+          <img
+            src="./assets/bookmark.svg"
+            alt="bookmark"
+            width="24"
+            height="24"
+          />
         </a>
       </button>
       <button class="button">
-        <img
-          rel="profile button"
-          src="./assets/cat.svg"
-          alt="profile"
-          width="24"
-          height="24"
-        />
+        <a href="index.html" aria-current="page" class="navbar__link">
+          <img src="./assets/cat.svg" alt="profile" width="24" height="24" />
+        </a>
       </button>
     </nav>
     <main class="card">
       <section class="card__1">
         <h2>Question 1</h2>
-        <p class="card__1--question">What is the scintific name for cat?</p>
-        <p class="card__1--answere">Felis catus</p>
+        <button type="button" class="card__bookmark">
+          <a href="index.html" aria-label="bookmark">
+            <img src="./assets/bookmark.svg" alt="bookmark" />
+          </a>
+        </button>
+        <p class="card__1--question">
+          <a>What is the scientific name for cat?</a>
+        </p>
+        <button class="show-answere">Show Answere</button>
+        <p class="card__1--answere" hidden>Felis catus</p>
       </section>
       <section class="card__2">
         <h2>Question 2</h2>
+        <button type="button" class="card__bookmark">
+          <a href="index.html" aria-label="bookmark">
+            <img src="./assets/bookmark.svg" alt="bookmark" />
+          </a>
+        </button>
         <p class="card__2--question">
-          What is the most commen cat race in Germany?
+          What is the most commen cat breed in Germany?
         </p>
-        <p class="card__2--answere">European shorthair</p>
+        <button class="show-answere">Show Answere</button>
+        <p class="card__2--answere" hidden>European shorthair</p>
       </section>
       <section class="card__3">
         <h2>Question 3</h2>
-        <p class="card__3--question">How many different cat races are there?</p>
-        <p class="card__3--answere">Up to 92 different cat races</p>
+        <button type="button" class="card__bookmark">
+          <a href="index.html" aria-label="bookmark">
+            <img src="./assets/bookmark.svg" alt="bookmark" />
+          </a>
+        </button>
+        <p class="card__3--question">
+          How many different cat breeds are there?
+        </p>
+        <button class="show-answere">Show Answere</button>
+        <p class="card__3--answere" hidden>Up to 92 different cat races</p>
       </section>
     </main>
   </body>
