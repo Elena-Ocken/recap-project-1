@@ -37,7 +37,7 @@ body {
   background-color: beige;
 }
 
-.card__1--answere :placeholder-shown {
+.card__1--answere {
   display: block;
 }
 .card__2 {
