@@ -11,14 +11,30 @@
     <header>
       <h1 class="header__title">Cat Quiz</h1>
     </header>
-    <nav class="navbar">
-      <a class="navbar__link">Home</a>
-      <a class="navbar__link">Bookmark</a>
-      <a class="navbar__link">Profile</a>
+    <nav class="navbar" aria-label="Homenavigation">
+      <button class="button">
+        <a href="index.html" aria-current="page">
+          <img src="./assets/house.svg" alt="Home" width="24" height="24" />
+        </a>
+      </button>
+      <button class="button">
+        <a href="index.html" aria-current="page">
+          <img src="./assets/bookmark.svg" alt="Home" width="24" height="24" />
+        </a>
+      </button>
+      <button class="button">
+        <img
+          rel="profile button"
+          src="./assets/cat.svg"
+          alt="profile"
+          width="24"
+          height="24"
+        />
+      </button>
     </nav>
     <main class="card">
       <section class="card__1">
-        <h2>question 1</h2>
+        <h2>Question 1</h2>
         <p class="card__1--question">What is the scintific name for cat?</p>
         <p class="card__1--answere">Felis catus</p>
       </section>
