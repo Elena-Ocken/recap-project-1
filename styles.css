@@ -1,6 +1,19 @@
 * {
   box-sizing: border-box;
 }
+
 body {
   font-family: "Courier New", Courier, monospace;
+  display: flex;
+}
+.navbar {
+  display: flex;
+  position: fixed;
+  bottom: 0;
+  justify-content: space-between;
+  width: 100%;
+}
+.button {
+  align-items: space-around;
+  width: 20%;
 }
