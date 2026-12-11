@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="Stylesheet" href="./styles.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./public/cat (1).png" />
+    <title>Quiz app</title>
+  </head>
+  <body>
+    <header>
+      <h1 class="header__title">Cat Quiz</h1>
+    </header>
+    <nav class="navbar" aria-label="Homenavigation">
+      <button class="button">
+        <a href="index.html" aria-current="page" class="navbar__link">
+          <img src="./assets/house.svg" alt="Home" width="24" height="24" />
+        </a>
+      </button>
+      <button class="button button__active">
+        <a href="bookmark.html" aria-current="page" class="navbar__link">
+          <img
+            src="./assets/bookmark.svg"
+            alt="bookmark"
+            width="24"
+            height="24"
+          />
+        </a>
+      </button>
+      <button class="button">
+        <a href="index.html" aria-current="page" class="navbar__link">
+          <img src="./assets/cat.svg" alt="profile" width="24" height="24" />
+        </a>
+      </button>
+    </nav>
+    <main class="card">
+      <section class="card__1">
+        <h2>Question 1</h2>
+        <button type="button" class="card__bookmark">
+          <a href="index.html" aria-label="bookmark">
+            <img src="./assets/bookmark.svg" alt="bookmark" />
+          </a>
+        </button>
+        <p class="card__1--question">
+          <a>What is the scientific name for cat?</a>
+        </p>
+        <button class="show-answere">Show Answere</button>
+        <p class="card__1--answere">Felis catus</p>
+      </section>
+      <section class="card__2">
+        <h2>Question 2</h2>
+        <button type="button" class="card__bookmark">
+          <a href="index.html" aria-label="bookmark">
+            <img src="./assets/bookmark.svg" alt="bookmark" />
+          </a>
+        </button>
+        <p class="card__2--question">
+          What is the most commen cat breed in Germany?
+        </p>
+        <button class="show-answere">Show Answere</button>
+        <p class="card__2--answere">European shorthair</p>
+      </section>
+      <section class="card__3">
+        <h2>Question 3</h2>
+        <button type="button" class="card__bookmark">
+          <a href="index.html" aria-label="bookmark">
+            <img src="./assets/bookmark.svg" alt="bookmark" />
+          </a>
+        </button>
+        <p class="card__3--question">
+          How many different cat breeds are there?
+        </p>
+        <button class="show-answere">Show Answere</button>
+        <p class="card__3--answere">Up to 92 different cat breeds</p>
+      </section>
+    </main>
+  </body>
+
+  <footer class="footer">
+    <small class="footer__text">© Copyright</small>
+  </footer>
+</html>
