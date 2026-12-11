@@ -5,4 +5,5 @@
   padding: 10px;
   width: 100%;
   background-color: rgb(163, 248, 248);
+  z-index: 10;
 }
