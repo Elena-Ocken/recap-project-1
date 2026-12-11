@@ -10,5 +10,6 @@
   background-color: rgba(0, 0, 255, 0.68);
 }
 .navbar__link--active {
-  color: blueviolet;
+  background-color: blueviolet;
+  z-index: 10;
 }
