@@ -1,45 +1,30 @@
-.card {
+main {
   padding: 100px;
-  justify-content: space-between;
-}
-.card__1 {
-  background-color: lavender;
-  border: 2px solid black;
-  padding: 20px 20px;
-  border-radius: 6px;
-  margin-block-end: 1.2em;
 }
 
-.card__2 {
+.card {
+  display: flex;
+  flex-direction: column;
   background-color: lavender;
   border: 2px solid black;
-  padding: 20px 20px;
+  padding: 20px;
   border-radius: 6px;
-  margin-block-end: 1.2em;
-}
-
-.card__3 {
-  background-color: lavender;
-  border: 2px solid black;
-  padding: 20px 20px;
-  border-radius: 6px;
-  margin-block-end: 1.2em;
+  margin-bottom: 1.2em;
+  position: relative;
 }
 
 .card__bookmark {
-  display: flex;
-  justify-self: right;
-  margin-bottom: 30px;
-  margin-top: 30px;
+  position: absolute;
+  top: 5px;
+  right: 5px;
 }
 
 .show-answere {
-  display: flex;
-  justify-self: center;
   font-size: medium;
   background-color: azure;
   border-radius: 6px;
+  align-self: center;
 }
-.show-answere :hover {
+.show-answere:hover {
   color: blue;
 }

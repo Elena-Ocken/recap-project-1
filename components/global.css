@@ -6,4 +6,5 @@ body {
   font-family: "Courier New", Courier, monospace;
   display: flex;
   background-color: azure;
+  margin: 0;
 }
